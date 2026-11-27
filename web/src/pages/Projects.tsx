@@ -70,11 +70,11 @@ const projects: Project[] = [
   },
   {
     id: 5,
-    title: "VoiceFlow AI — AI Phone Receptionist SaaS",
+    title: "WellSpring.ai — AI Phone Receptionist SaaS",
     description:
       "A full-stack AI receptionist platform for small service businesses: a Node/Express/PostgreSQL backend, a React Native mobile app, a Next.js web dashboard, and a Twilio + Gemini voice pipeline that answers real phone calls, has a natural conversation, and books real appointments — with SMS and email confirmations sent automatically.",
-    link: "https://voiceflow-ai-web.vercel.app/dashboard",
-    image: "landing.png",
+    link: "https://wellspringai.de/",
+    image: "web.png",
     tags: [
       "Node.js",
       "Express",
@@ -106,7 +106,15 @@ const projects: Project[] = [
       "A full-stack digital wallet application enabling users to send and receive money, with a Bun/Express/PostgreSQL backend containerized with Docker and deployed on Render, and a React + Vite + Tailwind frontend deployed on Vercel.",
     link: "https://frontend-jade-mu-68.vercel.app/",
     image: "pay.png",
-    tags: ["React", "TypeScript", "Bun", "Express", "PostgreSQL", "Docker", "Tailwind CSS"],
+    tags: [
+      "React",
+      "TypeScript",
+      "Bun",
+      "Express",
+      "PostgreSQL",
+      "Docker",
+      "Tailwind CSS",
+    ],
     year: 2026,
     status: "Live",
   },
@@ -117,7 +125,14 @@ const projects: Project[] = [
       "A headless e-commerce storeJavvy built with Next.js App Router and TypeScript, powered by the Shopify StoreJavvy GraphQL API for live product, collection, and cart data. Features server-rendered product/collection browsing, search, and a cookie-based cart backed by Server Actions for add/update/remove and Shopify-hosted checkout, styled with Tailwind CSS and fully responsive.",
     link: "https://javvy-store-nwr6vxgzx-odionusunobuns-projects.vercel.app/",
     image: "javvy.png",
-    tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "GraphQL", "Shopify Storefront API"],
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "GraphQL",
+      "Shopify Storefront API",
+    ],
     year: 2026,
     status: "In Progress",
   },
@@ -128,7 +143,18 @@ const projects: Project[] = [
       "A full-stack e-commerce platform for DJ gear featuring a Next.js 14 frontend with TypeScript and Tailwind CSS, and an Express backend with Drizzle ORM and PostgreSQL (Neon). Includes product catalog with dynamic pricing in EUR, search/filtering, JWT authentication, and cart management. Backend and frontend deployed to Render and Vercel respectively, with spinning vinyl hero animation and flight-case industrial aesthetic.",
     link: "https://wood-music.vercel.app",
     image: "woodmusic.png",
-    tags: ["Next.js", "TypeScript", "React", "Express", "PostgreSQL", "Drizzle ORM", "Neon", "Tailwind CSS", "Render", "Vercel"],
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Express",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Neon",
+      "Tailwind CSS",
+      "Render",
+      "Vercel",
+    ],
     year: 2026,
     status: "Live",
   },
@@ -139,7 +165,15 @@ const projects: Project[] = [
       "A responsive website for Show Not Tell, a video production and visual strategy company. Includes a Wistia video message, service presentation, process carousel, FAQ section, contact details, and appointment booking flow. Built with React, TypeScript, Vite, and React Router, with a warm editorial design focused on visual storytelling and direct client conversion.",
     link: "https://github.com/odionmurphy/Show-Not-Tell",
     image: "show.png",
-    tags: ["React", "TypeScript", "Vite", "React Router", "Wistia", "Responsive Design", "Video Production"],
+    tags: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "React Router",
+      "Wistia",
+      "Responsive Design",
+      "Video Production",
+    ],
     year: 2026,
   },
   {
@@ -182,6 +216,30 @@ const projects: Project[] = [
     ],
     year: 2026,
   },
+
+    {
+    id: 13,
+    title: "DJ  Booking & Portfolio Platform",
+    description:
+      "A full-stack booking website for an international DJ, live at djmurphy.de. Clients send event requests through a booking form, and the DJ reviews and approves them in a protected admin dashboard. Includes mixes and live-set videos uploaded straight to Cloudflare R2 with custom audio and video players, an AI booking assistant, a gigs calendar, a press kit, a genre showcase, social links, and the legal pages German law requires, plus cookie-free analytics. Secured with Supabase Auth and Row Level Security, tested with direct API calls. Built with Next.js 16, TypeScript, Tailwind CSS 4, and deployed on Vercel with a custom domain.",
+    link: "https://www.djmurphy.de",
+    image: "dj.png",
+    images: ["dj-home.png", "dj-mixes.png", "dj-booking.png", "dj-dashboard.png"],
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "Stripe",
+      "Cloudflare R2",
+      "OpenAI API",
+      "Full-Stack",
+      "Vercel",
+    ],
+    year: 2026,
+  },
+
 ];
 
 type ModalState = { images: string[]; index: number } | null;
@@ -281,7 +339,8 @@ export default function Projects() {
                   setModal({
                     ...modal,
                     index:
-                      (modal.index - 1 + modal.images.length) % modal.images.length,
+                      (modal.index - 1 + modal.images.length) %
+                      modal.images.length,
                   })
                 }
               >
