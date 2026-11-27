@@ -203,7 +203,7 @@ export default function App() {
                     Murphy Odion Usunobun
                   </h1>
                   <p className="text-lg sm:text-xl font-semibold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">
-                     Full-Stack Developer
+                    Full-Stack Developer
                   </p>
                   <p className="text-gray-300 mb-7 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
                     <Typing text="Results-driven Full-Stack Developer with hands-on experience" />
@@ -268,7 +268,10 @@ export default function App() {
                       </div>
                       <div className="mt-5 space-y-3">
                         {[
-                          { label: "EMAIL", value: "smithcelestine430@gmail.com" },
+                          {
+                            label: "EMAIL",
+                            value: "smithcelestine430@gmail.com",
+                          },
                           { label: "PHONE", value: "+49 15217744404" },
                           {
                             label: "LOCATION",
@@ -319,15 +322,24 @@ export default function App() {
                         About Me
                       </h2>
                       <p className="text-gray-300 mb-6 text-sm sm:text-base leading-relaxed">
-                        Equipped with a rigorous, two-year Full-Stack training
-                        foundation from the Digital Career Institute and
-                        specialized expertise in AI-driven process automation, I
-                        focus on writing clean, efficient code, building robust
-                        APIs, and creating seamless user experiences. From
-                        production websites to backend systems and automation
-                        pipelines, I care about how things work under the hood,
-                        not just how they look, and I'm ready to bring that
-                        mindset to a collaborative team.
+                       I’m a full-stack developer with extra focus on
+                        frontend. I have 2 years of full-stack training from
+                        Digital Career Institute in Berlin. During that time I
+                        continued developing my web apps using React, Next.js
+                        and TypeScript and building back end with Node.js and
+                        PostgreSQL. I like creating simple APIs and using them
+                        to build web apps. I focus on developing repetitive
+                        tasks and using automation tools like Zapier, n8n and
+                        Make to integrate different apps. I used this at a
+                        creative agency in Bremen to automate their appointment
+                        scheduling and the lead generation process which
+                        captured over 200 contacts. I utilize AI every day to
+                        create my browser based voice assistant and to write and
+                        check code. My passion lies in the unseen details of a
+                        product. Crafting back end flows to seamlessly connect
+                        and integrate APIs to create web applications. I enjoy
+                        making challenging tasks look effortless for the end
+                        user. I hope to bring this mindset of thinking to every team I’m a part of.
                       </p>
                       <h3 className="text-lg sm:text-xl font-semibold mb-4">
                         What I'm Doing
@@ -470,8 +482,8 @@ export default function App() {
                 </span>
               </div>
               <p className="text-gray-400 text-xs sm:text-sm leading-relaxed">
-                focused developer creating polished interfaces and
-                reliable web experiences.
+                focused developer creating polished interfaces and reliable web
+                experiences.
               </p>
             </div>
 
