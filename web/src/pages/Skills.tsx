@@ -38,9 +38,11 @@ const allSkills = [
   { name: "Airtable", icon: "📋" },
   { name: "Figma", icon: "🎨" },
   { name: "ElevenLabs", icon: "🎙️" },
-  { name: "Laravel", icon: " Laravel" },
-  { name: "Smarty", icon: " Smarty" }
-];
+  { name: "Laravel", icon: "🌿" },
+  { name: "Smarty", icon: " 📝" }, 
+]; 
+
+
 
 export default function Skills() {
   return (
