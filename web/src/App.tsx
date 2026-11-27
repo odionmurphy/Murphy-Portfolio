@@ -64,16 +64,8 @@ const EXPERIENCE = [
       "Collaborated closely with the design and development teams to translate wireframes into high-quality, responsive code",
     ],
   },
-  {
-    role: "Warehouse Forklift Operator",
-    company: "MPG Logistics",
-    location: "Menden, Germany",
-    period: "07/2021 – 12/2023",
-    points: [
-      "Managed warehouse logistics operations in a fast-paced environment",
-      "Ensured efficient loading, unloading, and storage of goods",
-    ],
-  },
+
+
   {
     role: "Business Assistant",
     company: "Odia Factory",
@@ -87,7 +79,7 @@ const EXPERIENCE = [
 
 const EDUCATION = [
   {
-    title: "AI and Automation Training",
+    title: "AI and Automation Development Program",
     org: "DCI Digital Career Institute GmbH",
     location: "Berlin, Germany",
     period: "10/2025 – 10/2026",
@@ -515,11 +507,11 @@ export default function App() {
 
           <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 pt-6 mt-6 border-t border-white/10 text-xs text-gray-500">
             <div>© {new Date().getFullYear()} Murphy Odion Usunobun.</div>
-            <div>Available for freelance and full-time opportunities.</div>
+            <div>Available for  full-time opportunities.</div>
           </div>
         </footer>
 
-        {cvOpen && (
+        {cvOpen && 
           <div
             className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
             onClick={() => setCvOpen(false)}
