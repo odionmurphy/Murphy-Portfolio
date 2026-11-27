@@ -477,10 +477,10 @@ export default function App() {
 
             <div className="flex flex-col sm:items-end gap-2 text-xs sm:text-sm text-gray-400">
               <a
-                href="mailto:smithcelestine430@gmail.com"
+                href="https://wellspringai.de/"
                 className="hover:text-blue-400 transition-colors"
               >
-                smithcelestine430@gmail.com
+                wellspringai.de
               </a>
               <a
                 href="https://github.com/odionmurphy"
