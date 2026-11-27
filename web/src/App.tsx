@@ -268,7 +268,7 @@ export default function App() {
                       </div>
                       <div className="mt-5 space-y-3">
                         {[
-                          { label: "EMAIL", value: "djmurphy041@gmail.com" },
+                          { label: "EMAIL", value: "smithcelestine430@gmail.com" },
                           { label: "PHONE", value: "+49 15217744404" },
                           {
                             label: "LOCATION",
