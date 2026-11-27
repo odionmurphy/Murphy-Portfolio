@@ -3,11 +3,11 @@ import React from "react";
 const categories = [
   {
     title: "Frontend Development",
-    items: ["React", "Next.js", "Vue.js", "TypeScript", "JavaScript (ES6+)", "HTML5 / CSS3", "SCSS/SASS", "Tailwind CSS"],
+    items: ["React", "Next.js", "Vue.js", "TypeScript", "JavaScript (ES6+)", "Smarty", "HTML5 / CSS3", "SCSS/SASS", "Tailwind CSS"],
   },
   {
     title: "Backend & Databases",
-    items: ["Node.js", "Express.js", "PHP", "REST API development", "PostgreSQL", "MongoDB"],
+    items: ["Node.js", "Express.js", "PHP", "REST API development", "PostgreSQL", "MongoDB", "Laravel"],
   },
   {
     title: "Tools, DevOps & Automation",
@@ -38,6 +38,8 @@ const allSkills = [
   { name: "Airtable", icon: "📋" },
   { name: "Figma", icon: "🎨" },
   { name: "ElevenLabs", icon: "🎙️" },
+  { name: "Laravel", icon: " Laravel" },
+  { name: "Smarty", icon: " Smarty" }
 ];
 
 export default function Skills() {
