@@ -245,7 +245,7 @@ const projects: Project[] = [
     id: 14,
     title: "ShopLaser: PHP Online Shop",
     description:
-      "A German-language demo shop for fashion, shoes and accessories, built with PHP and Smarty templates. Shoppers choose variants and sizes, create an account and pay by card through Stripe Checkout in test mode. Prices are calculated on the server, and signed Stripe webhooks update the order status. Includes hashed passwords, CSRF protection, login rate limiting and database-backed sessions. Runs in a Docker container on Vercel with a MySQL-compatible TiDB Cloud database. Try it with test card 4242 4242 4242 4242, any future date and any CVC.",
+      "ShopLaser is a German-language online shop demo for fashion, shoes and accessories, built with PHP and Smarty. Visitors can browse and filter products, preview example variants, manage a cart, create an account and try the Stripe test checkout. MySQL stores account and order data, while server-side price checks and signed webhooks support the checkout flow. All products, prices and transactions are for demonstration only.",
     link: "https://smarty-shop-rose.vercel.app/",
     image: "smarty.png",
    
