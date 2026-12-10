@@ -240,6 +240,30 @@ const projects: Project[] = [
     year: 2026,
   },
 
+
+    {
+    id: 14,
+    title: "ShopLaser: PHP Online Shop",
+    description:
+      "A German-language demo shop for fashion, shoes and accessories, built with PHP and Smarty templates. Shoppers choose variants and sizes, create an account and pay by card through Stripe Checkout in test mode. Prices are calculated on the server, and signed Stripe webhooks update the order status. Includes hashed passwords, CSRF protection, login rate limiting and database-backed sessions. Runs in a Docker container on Vercel with a MySQL-compatible TiDB Cloud database. Try it with test card 4242 4242 4242 4242, any future date and any CVC.",
+    link: "https://smarty-shop-rose.vercel.app/",
+    image: "smarty.png",
+   
+    tags: [
+      "PHP",
+      "Smarty",
+      "JavaScript",
+      "CSS",
+      "MySQL",
+      "TiDB Cloud",
+      "Stripe",
+      "Docker",
+      "Full-Stack",
+      "Vercel",
+    ],
+    year: 2026,
+  },
+
 ];
 
 type ModalState = { images: string[]; index: number } | null;
