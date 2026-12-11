@@ -63,7 +63,7 @@ const projects: Project[] = [
     description:
       "A digital products storefront for templates, code snippets, datasets, and guides — with product browsing, search, categories, a shopping cart, and a checkout flow, backed by an Express + Prisma API.",
     link: "https://portfolio-eta-rust-5g0s1ohty3.vercel.app/",
-    image: "digital.png",
+    image: "neter.png",
     tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Express", "Prisma"],
     year: 2026,
     status: "Live",
