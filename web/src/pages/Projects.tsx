@@ -181,7 +181,7 @@ const projects: Project[] = [
     title: "Northstar Digital Market - Digital Commerce Platform",
     description:
       "An enterprise-level digital commerce solution to offer digital products and commerce solutions. Includes a product catalog, category filtering and search, product detail pages with features and benefits with pricing and FAQs, sales inquiry form, navigation, cinematic sky backgrounds with animated visual transitions, and product experience designed specifically for Operations, Security, Intelligence, and commerce integrations. Developed with PHP, HTML, CSS, and JavaScript using a dark publishing interface to create clarity, trust, and conversion.",
-    link: "https://murphy1.onrender.com/index.php",
+    link: "https://murphy1.onrender.com",
     image: "nord.png",
     tags: [
       "PHP",
